@@ -1,0 +1,7 @@
+@router.get("/admin-dashboard")
+def admin_dashboard(
+    current_user=Depends(admin_only)
+):
+    return {
+        "message": "Welcome Admin"
+    }
